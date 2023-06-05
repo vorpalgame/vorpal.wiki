@@ -1,0 +1,3 @@
+Working on installation instructions. Initial take is the project should just build and run from the root project.
+
+Be sure to have raylib requirements set up. For example, one of a number of free compilers can be used and the the Go flag for using C needs to be set or you'll get a vector2 error when compiling. More documentation coming...
